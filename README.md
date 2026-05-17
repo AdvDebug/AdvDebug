@@ -9,7 +9,7 @@ I’m a **self-taught developer** and **security engineer** with a strong intere
 - Low-level programming
 
 ## 🚀 Recent Projects
-- [Brovan](https://github.com/AdvDebug/NoMoreCookies) - Binary user-mode emulator for PE, ELF, memory dumps and even unrecognized file formats.
+- [Brovan](https://github.com/AdvDebug/Brovan) - Binary user-mode emulator for PE, ELF, memory dumps and even unrecognized file formats.
 - [De4py](https://github.com/Fadi002/De4py) - Python reverse engineering toolkit (maintainer. built with [Fadi002](https://github.com/Fadi002))
 - [AntiCrack-DotNet](https://github.com/AdvDebug/AntiCrack-DotNet) - Advanced anti-cracking protection for .NET applications
 - [NoMoreCookies](https://github.com/AdvDebug/NoMoreCookies) - Browser Protector against various info stealers (not maintained anymore)
