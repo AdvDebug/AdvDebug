@@ -16,8 +16,16 @@ I’m a **self-taught developer** and **security engineer** with a strong intere
 
 ## 📊 GitHub Stats
 <div align="center">
-  <img src="https://ghstats.dev/api/card?username=AdvDebug" alt="GitHub Stats Card" />
-  <img src="https://ghstats.dev/api/langs?username=AdvDebug" alt="Top Languages" />
+  <table>
+    <tr>
+      <td align="center" valign="middle">
+        <img src="https://ghstats.dev/api/card?username=AdvDebug" alt="GitHub Stats Card" height="180" />
+      </td>
+      <td align="center" valign="middle">
+        <img src="https://ghstats.dev/api/langs?username=AdvDebug" alt="Top Languages" height="180" />
+      </td>
+    </tr>
+  </table>
 </div>
 
 ## 🌐 Connect With Me
