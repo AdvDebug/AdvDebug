@@ -16,8 +16,8 @@ I’m a **self-taught developer** and **security engineer** with a strong intere
 
 ## 📊 GitHub Stats
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=AdvDebug&show_icons=true&include_all_commits=true&count_private=true&theme=dracula&hide_border=false" height="150" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=AdvDebug&layout=compact&langs_count=5&theme=dracula&hide_border=false" height="150" alt="Top Languages" />
+  <img src="https://ghstats.dev/api/card?username=AdvDebug" alt="GitHub Stats Card" />
+  <img src="https://ghstats.dev/api/langs?username=AdvDebug" alt="Top Languages" />
 </div>
 
 ## 🌐 Connect With Me
