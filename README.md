@@ -14,20 +14,6 @@ I’m a **self-taught developer** and **security engineer** with a strong intere
 - [AntiCrack-DotNet](https://github.com/AdvDebug/AntiCrack-DotNet) - Advanced anti-cracking protection for .NET applications
 - [NoMoreCookies](https://github.com/AdvDebug/NoMoreCookies) - Browser Protector against various info stealers (not maintained anymore)
 
-## 📊 GitHub Stats
-<div align="center">
-  <table>
-    <tr>
-      <td align="center" valign="middle">
-        <img src="https://ghstats.dev/api/card?username=AdvDebug" alt="GitHub Stats Card" height="180" />
-      </td>
-      <td align="center" valign="middle">
-        <img src="https://ghstats.dev/api/langs?username=AdvDebug" alt="Top Languages" height="180" />
-      </td>
-    </tr>
-  </table>
-</div>
-
 ## 🌐 Connect With Me
 - LinkedIn: [linkedin.com/in/AdvDebug](https://linkedin.com/in/AdvDebug)
 - Twitter (X): [x.com/AdvDebug](https://x.com/AdvDebug)
